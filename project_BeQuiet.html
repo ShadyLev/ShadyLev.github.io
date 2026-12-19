@@ -1,8 +1,15 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Game Development Portfolio</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="motion.css">
+<script src="site.js" defer></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
 
 
 <div id="wrapper">
@@ -14,19 +21,19 @@
         <br>
         <topIcons>
           <a href="Pdf/Benedykt_Cieslinski_CV.pdf" target="_new">
-            <img src="Images/cvicon.png" width="36" height="36" title="Resume">
+            <img alt="Resume (PDF)" src="Images/cvicon.png" width="36" height="36" title="Resume">
           </a>
           &nbsp;
           <a href="https://www.linkedin.com/in/benedyktcieslinski/" target="_new">
-            <img src="Images/linkedInIcon.png" width="36" height="36" title="LinkedIn Profile">
+            <img alt="LinkedIn" src="Images/linkedInIcon.png" width="36" height="36" title="LinkedIn Profile">
           </a>
           &nbsp;
           <a href="https://twitter.com/ShadyLev" target="_new">
-            <img src="Images/twitterIcon.png" width="36" height="36" title="Twitter Profile">
+            <img alt="Twitter" src="Images/twitterIcon.png" width="36" height="36" title="Twitter Profile">
           </a>
           &nbsp;
           <a href="https://shadylev.itch.io" target="_new">
-            <img src="Images/itchioIcon.png" width="36" height="36" title="Itch.Io Profile">
+            <img alt="itch.io" src="Images/itchioIcon.png" width="36" height="36" title="Itch.Io Profile">
           </a>
         </topIcons>
       </div>
@@ -52,8 +59,6 @@
   <a href="cv.html">About & Resume</a>
   <a href="contact.html">Contact</a>
 </div>
-</head>
-<body>
 
   <hr id="BeQuiet" class="rounded">
   <h1 class="greenEntry">Be Quiet</h1>
@@ -71,12 +76,12 @@
 
   <div class="mySlides">
     <div class="numbertext">2 / 3</div>
-      <img src="Images/BeQuiet/BeQuiet2.png" style="width:100%">
+      <img loading="lazy" src="Images/BeQuiet/BeQuiet2.png" style="width:100%">
   </div>
 
   <div class="mySlides">
     <div class="numbertext">3 / 3</div>
-      <img src="Images/BeQuiet/controllerImage2.jpg" style="width:100%">
+      <img loading="lazy" src="Images/BeQuiet/controllerImage2.jpg" style="width:100%">
   </div>
 
 
@@ -92,13 +97,13 @@
   <!-- Thumbnail images -->
   <div class="row">
     <div class="column">
-      <img class="demo cursor" src="Images/BeQuiet/BeQuiet1.png" style="width:100%" onclick="currentSlide(1)" alt="Main Menu">
+      <img loading="lazy" class="demo cursor" src="Images/BeQuiet/BeQuiet1.png" style="width:100%" onclick="currentSlide(1)" alt="Main Menu">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/BeQuiet/BeQuiet2.png" style="width:100%" onclick="currentSlide(2)" alt="Gameplay">
+      <img loading="lazy" class="demo cursor" src="Images/BeQuiet/BeQuiet2.png" style="width:100%" onclick="currentSlide(2)" alt="Gameplay">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/BeQuiet/controllerImage2.jpg" style="width:100%" onclick="currentSlide(3)" alt="Arduino controller">
+      <img loading="lazy" class="demo cursor" src="Images/BeQuiet/controllerImage2.jpg" style="width:100%" onclick="currentSlide(3)" alt="Arduino controller">
     </div>
   </div>
 </div>
