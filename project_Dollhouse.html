@@ -72,27 +72,27 @@
   </div>
   <div class="mySlides">
     <div class="numbertext">2 / 7</div>
-      <img src="Images/Dollhouse/sotc1.png" style="width:100%">
+      <img loading="lazy" src="Images/Dollhouse/sotc1.png" style="width:100%">
   </div>
   <div class="mySlides">
     <div class="numbertext">3 / 7</div>
-      <img src="Images/Dollhouse/sotc2.png" style="width:100%">
+      <img loading="lazy" src="Images/Dollhouse/sotc2.png" style="width:100%">
   </div>
   <div class="mySlides">
     <div class="numbertext">4 / 7</div>
-      <img src="Images/Dollhouse/sotc3.png" style="width:100%">
+      <img loading="lazy" src="Images/Dollhouse/sotc3.png" style="width:100%">
   </div>
   <div class="mySlides">
     <div class="numbertext">5 / 7</div>
-      <img src="Images/Dollhouse/sotc4gif.gif" style="width:100%">
+      <video data-src="Images/Dollhouse/sotc4gif.mp4" poster="Images/Dollhouse/sotc4gif.jpg" width="562" height="300" style="width:100%" autoplay loop muted playsinline preload="none"></video>
   </div>
   <div class="mySlides">
     <div class="numbertext">6 / 7</div>
-      <img src="Images/Dollhouse/sotc5gif.gif" style="width:100%">
+      <video data-src="Images/Dollhouse/sotc5gif.mp4" poster="Images/Dollhouse/sotc5gif.jpg" width="470" height="250" style="width:100%" autoplay loop muted playsinline preload="none"></video>
   </div>
   <div class="mySlides">
     <div class="numbertext">7 / 7</div>
-      <img src="Images/Dollhouse/sotc6gif.gif" style="width:100%">
+      <video data-src="Images/Dollhouse/sotc6gif.mp4" poster="Images/Dollhouse/sotc6gif.jpg" width="564" height="300" style="width:100%" autoplay loop muted playsinline preload="none"></video>
   </div>
 
 
@@ -108,25 +108,25 @@
   <!-- Thumbnail images -->
   <div class="row">
     <div class="column">
-      <img class="demo cursor" src="Images/Dollhouse/Doll_Promo.jpg" style="width:100%" onclick="currentSlide(1)" alt="Game concept art.">
+      <img loading="lazy" class="demo cursor" src="Images/Dollhouse/Doll_Promo.jpg" style="width:100%" onclick="currentSlide(1)" alt="Game concept art.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/Dollhouse/sotc1.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot.">
+      <img loading="lazy" class="demo cursor" src="Images/Dollhouse/sotc1.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/Dollhouse/sotc2.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot.">
+      <img loading="lazy" class="demo cursor" src="Images/Dollhouse/sotc2.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/Dollhouse/sotc3.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot.">
+      <img loading="lazy" class="demo cursor" src="Images/Dollhouse/sotc3.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/Dollhouse/sotc4gif.gif" style="width:100%" onclick="currentSlide(1)" alt="Hiding mechanic.">
+      <img loading="lazy" class="demo cursor" src="Images/Dollhouse/sotc4gif.jpg" style="width:100%" onclick="currentSlide(1)" alt="Hiding mechanic.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/Dollhouse/sotc5gif.gif" style="width:100%" onclick="currentSlide(1)" alt="Sacrifice mechanic.">
+      <img loading="lazy" class="demo cursor" src="Images/Dollhouse/sotc5gif.jpg" style="width:100%" onclick="currentSlide(1)" alt="Sacrifice mechanic.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/Dollhouse/sotc6gif.gif" style="width:100%" onclick="currentSlide(1)" alt="Flash mechanic.">
+      <img loading="lazy" class="demo cursor" src="Images/Dollhouse/sotc6gif.jpg" style="width:100%" onclick="currentSlide(1)" alt="Flash mechanic.">
     </div>
   </div>
 </div>
@@ -201,14 +201,14 @@
    <li>Shooting tracking darts and dashing towards the player (Abilities on cooldown).</li>
  </ul>
   <center>
-    <img src="Images/Dollhouse/Sarge_BT.png" width="80%" heigh="80%">
+    <img loading="lazy" src="Images/Dollhouse/Sarge_BT.png" width="80%" heigh="80%">
   </center>
   <p>To create this AI I had to usilise the power of behaviour trees in Unreal Engine. Different custom tasks were created for Sarge's different behaviours with decorators and services to 
     update the blackboard and check the conditions required to perform a task.
   </p>
   <center>
   <p class="greenEntry">Example of Sarge's abilities in the behaviour tree:</p>
-    <div class="grid-element"><img src="Images/Dollhouse/SargeAbilitiesBT.png" width="80%" heigh="80%"></div>
+    <div class="grid-element"><img loading="lazy" src="Images/Dollhouse/SargeAbilitiesBT.png" width="80%" heigh="80%"></div>
   </center>
   <p>
     The selector node can choose one of two abilities to perform. But firstly the decorators must allow this branch of the tree to be exectued. For the game's purposes I used two decorators.
@@ -222,7 +222,7 @@
     By using Unreal Engines built in widget creator and animation tools I was able to create smooth and polished looking UI that let's the player easly navigate through the game's UI.
   </p>
   <center>
-    <video width="640" height="480" controls>
+    <video width="640" height="480" controls preload="none" poster="Images/Dollhouse/UIShowcase_poster.jpg">
       <source src="Images/Dollhouse/UIShowcase.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
@@ -233,7 +233,7 @@
     to trigger an event after a special set of keys had been pressed in the right order. Obviously inspired by the legendary Konami code.
   </p>
   <center>
-    <div class="grid-element"><img src="Images/Dollhouse/CheckHiddenButtons.png" width="80%" heigh="80%"></div>
+    <div class="grid-element"><img loading="lazy" src="Images/Dollhouse/CheckHiddenButtons.png" width="80%" heigh="80%"></div>
   </center>
   <p>Firstly I needed an array of Key values to create the secret code, then whenever the player triggers the "AnyKey" event I check if the triggered key matches the key at the current index.
     If it does not match we simply reset the index back to 0. If it does on the other hand we will check if we are at the last possible index by comparing the index value to the length of the 
@@ -244,7 +244,7 @@
     a key to open or simple just opened. The angle of the door can be adjusted by designers as well as the duration of locked door prompt. The door can also be opened by default.
   </p>
   <center>
-    <video width="640" height="480" controls>
+    <video width="640" height="480" controls preload="none" poster="Images/Dollhouse/DoorShowcase_poster.jpg">
       <source src="Images/Dollhouse/DoorShowcase.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
@@ -309,5 +309,6 @@
   }
   </script>
 
+<script src="lazy-video.js" defer></script>
 </body>
 </html>
