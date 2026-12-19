@@ -71,17 +71,17 @@
 
   <div class="mySlides">
     <div class="numbertext">2 / 4</div>
-    <img src="Images/LostLab/ll2.png" style="width:100%">
+    <img loading="lazy" src="Images/LostLab/ll2.png" style="width:100%">
   </div>
 
   <div class="mySlides">
     <div class="numbertext">3 / 4</div>
-    <img src="Images/LostLab/ll3.png" style="width:100%">
+    <img loading="lazy" src="Images/LostLab/ll3.png" style="width:100%">
   </div>
 
   <div class="mySlides">
     <div class="numbertext">4 / 4</div>
-    <img src="Images/LostLab/ll4.png" style="width:100%">
+    <img loading="lazy" src="Images/LostLab/ll4.png" style="width:100%">
   </div>
 
 
@@ -97,16 +97,16 @@
   <!-- Thumbnail images -->
   <div class="row">
     <div class="column">
-      <img class="demo cursor" src="Images/LostLab/ll1.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot no1.">
+      <img loading="lazy" class="demo cursor" src="Images/LostLab/ll1.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot no1.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/LostLab/ll2.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot no2.">
+      <img loading="lazy" class="demo cursor" src="Images/LostLab/ll2.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot no2.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/LostLab/ll3.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot no3.">
+      <img loading="lazy" class="demo cursor" src="Images/LostLab/ll3.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot no3.">
     </div>
     <div class="column">
-      <img class="demo cursor" src="Images/LostLab/ll4.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot no4.">
+      <img loading="lazy" class="demo cursor" src="Images/LostLab/ll4.png" style="width:100%" onclick="currentSlide(1)" alt="Game screenshot no4.">
     </div>
   </div>
 </div>
@@ -187,7 +187,7 @@
     this example I am sending the point position, color, size and a int to indicate if the point is using it's own default gradient color or a new static color.
   </p>
   <center>
-    <img src="Images/LostLab/CustomVFXData.png" width="80%" heigh="80%">
+    <img loading="lazy" src="Images/LostLab/CustomVFXData.png" width="80%" heigh="80%">
   </center>
   <p>This custom struct data is then added to a list containing all new points to be displayed. When ready that list is then added to a graphics buffer which is sent to the VFX Graph.
     After that I simply sample the graphics buffer to gain the required data and initialize the new particles. 
@@ -196,7 +196,7 @@
     This method enables more customisation of single particles.
   </p>
   <center>
-  <video width="640" height="480" controls>
+  <video width="640" height="480" controls preload="none" poster="Images/LostLab/ScannerExample_poster.jpg">
     <source src="Images/LostLab/ScannerExample.mp4" type="video/mp4">
   Your browser does not support the video tag.
   </video>
@@ -213,7 +213,7 @@
 	So all we have to do in code is to create the NiagaraComponent, Activate it and feed the correct ArrayData into the values:
   </p>
   <center>
-    <img src="Images/LostLab/NiagaraCreationAndUsage.png" width="80%" heigh="80%">
+    <img loading="lazy" src="Images/LostLab/NiagaraCreationAndUsage.png" width="80%" heigh="80%">
   </center>
 	<p>
 	But how do I get the particle data? The normal scan implementation is the same as the Unity one, however the Big Scan differs a bit. 
@@ -228,17 +228,17 @@
 	the VerticalScanAngle to run the function again.
 	</p>
 	<center>
-		<img src="Images/LostLab/BigScanUpdate.png" width="40%" heigh="40%">
+		<img loading="lazy" src="Images/LostLab/BigScanUpdate.png" width="40%" heigh="40%">
 		<figcaption>Figure 1.</figcaption>
 	</center>
 	<center>
 		<div class="grid-container" style="grid-template-columns: repeat(2,1fr);">
 		  <div class="grid-element">
-			<img src="Images/LostLab/BigScanMethod.png" width="80%" heigh="80%">
+			<img loading="lazy" src="Images/LostLab/BigScanMethod.png" width="80%" heigh="80%">
 			<figcaption>Figure 2.</figcaption>
 		  </div>
 		  <div class="grid-element">
-			<img src="Images/LostLab/RotateMethod.png" width="80%" heigh="80%">
+			<img loading="lazy" src="Images/LostLab/RotateMethod.png" width="80%" heigh="80%">
 			<figcaption>Figure 3.</figcaption>
 		  </div>
 		</div>
