@@ -376,3 +376,8 @@ topIcons a{
   opacity: 1;
 }
 /* END SLIDWSHOW */
+/* Looping demo clips (converted from GIFs) and showcase videos */
+video {
+  max-width: 100%;
+  height: auto;
+}
