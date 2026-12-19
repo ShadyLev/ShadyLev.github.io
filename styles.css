@@ -34,9 +34,9 @@ ul{
   }
 
   #logo {
-    width: 1023px;
-    height: 124x;
+    max-width: 1023px;
     background: url(Images/Banner.png) no-repeat left top;
+    background-size: contain;
     margin-top: -1px;
     margin-right: auto;
     margin-bottom: 0;
@@ -53,7 +53,8 @@ ul{
   }
 
   #wrapper {
-    width: 1024px;
+    width: 100%;
+    max-width: 1024px;
     background-color: #212229;
     background-repeat: inherit;
     background-position: left top;
@@ -148,14 +149,24 @@ color: white;
   background-color: #0b90ce;
 }
 
-/* Show the dropdown menu on hover */
-.dropdown:hover .dropdown-content {
+/* Show the dropdown menu on hover, or when tapped on a touch screen */
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
   display: block;
 }
 
-img {
+img, video, iframe {
   max-width: 100%;
+}
+
+img, video {
   height: auto;
+}
+
+/* Keep embedded YouTube players 16:9 when they shrink */
+iframe[src*="youtube.com"] {
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
 img.border{
@@ -244,7 +255,8 @@ topIcons a{
 }
 
 .textbox{
-  width: 800px;
+  width: 100%;
+  max-width: 800px;
   margin-top: 0;
   margin-right: auto;
   margin-bottom: 0;
@@ -376,3 +388,49 @@ topIcons a{
   opacity: 1;
 }
 /* END SLIDWSHOW */
+
+/* PHONES AND SMALL SCREENS */
+@media (max-width: 700px) {
+  h1 { font-size: 32px; }
+  h2 { font-size: 21px; }
+
+  p, ul, ol {
+    font-size: 17px;
+    padding-right: 15px;
+  }
+
+  .topnav a,
+  .dropdown .dropbtn {
+    padding: 12px 10px;
+    font-size: 16px;
+  }
+
+  img.border,
+  .center {
+    width: 90%;
+  }
+
+  .textbox {
+    padding: 0 5px;
+  }
+
+  /* Stack image grids in one column */
+  .grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+
+  /* Tapping would blow images up past the screen edge */
+  .grid-element > img:hover {
+    -webkit-transform: none;
+    transform: none;
+  }
+
+  /* Bigger tap targets on slideshow arrows */
+  .prev,
+  .next {
+    padding: 12px;
+    margin-top: -22px;
+  }
+}
